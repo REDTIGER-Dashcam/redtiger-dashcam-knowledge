@@ -1,0 +1,16 @@
+model_id,storage_type,min_capacity_gb,max_capacity_gb,source_id,status,last_verified,notes
+f9,microSD,32,256,SRC-MAN-F9,confirmed,2026-12-28,
+f7np,microSD,,512,SRC-MAN-F7NP,source_conflict,2026-12-28,Current manual
+f7np,microSD,32,256,SRC-HC-F7NP,source_conflict,2026-12-28,Help center product page
+f7na,microSD,,512,SRC-MAN-F7NA,source_conflict,2026-12-28,Current manual
+f7na,microSD,32,256,SRC-HC-F7NA,source_conflict,2026-12-28,Help center product page
+f7n-touch,microSD,32,256,SRC-MAN-F7N-TOUCH,confirmed,2026-12-28,
+f7n-elite,microSD,32,256,SRC-MAN-F7N-ELITE,confirmed,2026-12-28,
+f17,microSD,32,512,SRC-MAN-F17,source_conflict,2026-12-28,Manual and help center specification table
+f17,microSD,32,256,SRC-WEB-F17,source_conflict,,Earlier check. Recheck required.
+f17-elite,microSD,32,512,SRC-HC-F17-ELITE,confirmed,2026-12-28,Maximum also stated in the manual
+f17-plus,microSD,32,512,SRC-HC-F17-PLUS,confirmed,2026-12-28,Maximum also stated in the manual
+f77,built-in eMMC (original version),128,128,SRC-MAN-F77,confirmed,2026-12-28,Records to built-in storage
+f77,built-in eMMC (upgrade version),256,256,SRC-MAN-F77-V2,confirmed,2026-12-28,Records to built-in storage
+f77,microSD (footage transfer only),32,256,SRC-HC-F77,confirmed,2026-12-28,Does not expand recording storage
+a3,microSD,32,256,SRC-MAN-A3,confirmed,2026-12-28,

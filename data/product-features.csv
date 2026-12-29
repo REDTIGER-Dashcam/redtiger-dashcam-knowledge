@@ -1,0 +1,65 @@
+model_id,feature,supported,details,source_id,status,last_verified
+f9,touchscreen,no,No screen,SRC-HC-F9,confirmed,2026-12-28
+f9,voice_control,no,,SRC-HC-F9,confirmed,2026-12-28
+f9,gps,yes,GPS module in mount,SRC-MAN-F9,confirmed,2026-12-28
+f9,phone_app,yes,Redtiger Cam app over local Wi-Fi,SRC-HC-F9,confirmed,2026-12-28
+f9,parking_mode,yes,Requires a separately purchased hardwire kit,SRC-HC-F9,confirmed,2026-12-28
+f9,cabin_camera,no,,SRC-HC-F9,confirmed,2026-12-28
+f7np,touchscreen,no,,SRC-HC-F7NP,confirmed,2026-12-28
+f7np,voice_control,no,,SRC-HC-F7NP,confirmed,2026-12-28
+f7np,gps,yes,GPS menu listed in manual,SRC-MAN-F7NP,confirmed,2026-12-28
+f7np,phone_app,yes,Redtiger Cam app over local Wi-Fi,SRC-HC-F7NP,confirmed,2026-12-28
+f7np,parking_mode,yes,Requires a separately purchased hardwire kit,SRC-HC-F7NP,confirmed,2026-12-28
+f7np,cabin_camera,no,,SRC-HC-F7NP,confirmed,2026-12-28
+f7na,touchscreen,yes,,SRC-HC-F7NA,confirmed,2026-12-28
+f7na,voice_control,yes,,SRC-HC-F7NA,confirmed,2026-12-28
+f7na,gps,yes,GPS menu listed in manual,SRC-MAN-F7NA,confirmed,2026-12-28
+f7na,phone_app,yes,Redtiger Cam app over local Wi-Fi,SRC-HC-F7NA,confirmed,2026-12-28
+f7na,parking_mode,yes,Requires a separately purchased hardwire kit,SRC-HC-F7NA,confirmed,2026-12-28
+f7na,cabin_camera,no,,SRC-HC-F7NA,confirmed,2026-12-28
+f7na,driver_assistance_alerts,yes,Lane departure; forward collision; stop and go,SRC-HC-F7NA,confirmed,2026-12-28
+f7n-touch,touchscreen,yes,,SRC-HC-F7N-TOUCH,confirmed,2026-12-28
+f7n-touch,voice_control,yes,,SRC-HC-F7N-TOUCH,confirmed,2026-12-28
+f7n-touch,gps,yes,GPS menu listed in manual,SRC-MAN-F7N-TOUCH,confirmed,2026-12-28
+f7n-touch,phone_app,yes,Redtiger Cam app over local Wi-Fi,SRC-HC-F7N-TOUCH,confirmed,2026-12-28
+f7n-touch,parking_mode,yes,Requires a separately purchased hardwire kit,SRC-HC-F7N-TOUCH,confirmed,2026-12-28
+f7n-touch,cabin_camera,no,,SRC-HC-F7N-TOUCH,confirmed,2026-12-28
+f7n-elite,touchscreen,yes,,SRC-HC-F7N-ELITE,confirmed,2026-12-28
+f7n-elite,voice_control,yes,,SRC-HC-F7N-ELITE,confirmed,2026-12-28
+f7n-elite,gps,yes,GPS menu listed in manual,SRC-MAN-F7N-ELITE,confirmed,2026-12-28
+f7n-elite,phone_app,yes,Redtiger Cam app over local Wi-Fi,SRC-HC-F7N-ELITE,confirmed,2026-12-28
+f7n-elite,parking_mode,yes,Requires a separately purchased hardwire kit,SRC-HC-F7N-ELITE,confirmed,2026-12-28
+f7n-elite,cabin_camera,no,,SRC-HC-F7N-ELITE,confirmed,2026-12-28
+f17,touchscreen,no,,SRC-HC-F17,confirmed,2026-12-28
+f17,voice_control,no,,SRC-HC-F17,confirmed,2026-12-28
+f17,gps,yes,GPS menu listed in manual,SRC-MAN-F17,confirmed,2026-12-28
+f17,phone_app,yes,Redtiger Cam app over local Wi-Fi,SRC-HC-F17,confirmed,2026-12-28
+f17,parking_mode,yes,Requires a separately purchased hardwire kit,SRC-HC-F17,confirmed,2026-12-28
+f17,cabin_camera,yes,,SRC-HC-F17,confirmed,2026-12-28
+f17,cabin_infrared_lights,yes,IR LEDs: Off / On / Auto,SRC-MAN-F17,confirmed,2026-12-28
+f17-elite,touchscreen,yes,,SRC-HC-F17-ELITE,confirmed,2026-12-28
+f17-elite,voice_control,yes,,SRC-HC-F17-ELITE,confirmed,2026-12-28
+f17-elite,gps,yes,GPS menu listed in manual,SRC-MAN-F17-ELITE,confirmed,2026-12-28
+f17-elite,phone_app,yes,Redtiger Cam app over local Wi-Fi,SRC-HC-F17-ELITE,confirmed,2026-12-28
+f17-elite,parking_mode,yes,Requires a separately purchased hardwire kit,SRC-HC-F17-ELITE,confirmed,2026-12-28
+f17-elite,cabin_camera,yes,,SRC-HC-F17-ELITE,confirmed,2026-12-28
+f17-plus,touchscreen,yes,,SRC-HC-F17-PLUS,confirmed,2026-12-28
+f17-plus,voice_control,yes,,SRC-HC-F17-PLUS,confirmed,2026-12-28
+f17-plus,gps,yes,GPS menu listed in manual,SRC-MAN-F17-PLUS,confirmed,2026-12-28
+f17-plus,phone_app,yes,Redtiger Cam app over local Wi-Fi,SRC-HC-F17-PLUS,confirmed,2026-12-28
+f17-plus,parking_mode,yes,Requires a separately purchased hardwire kit,SRC-HC-F17-PLUS,confirmed,2026-12-28
+f17-plus,cabin_camera,yes,Separate front cabin and rear cabin channels,SRC-HC-F17-PLUS,confirmed,2026-12-28
+f17-plus,cabin_infrared_lights,yes,IR night vision,SRC-HC-F17-PLUS,confirmed,2026-12-28
+f77,touchscreen,yes,,SRC-HC-F77,confirmed,2026-12-28
+f77,voice_control,yes,,SRC-HC-F77,confirmed,2026-12-28
+f77,gps,yes,GPS menu listed in manual,SRC-MAN-F77,confirmed,2026-12-28
+f77,phone_app,yes,Redtiger Cam app over local Wi-Fi,SRC-HC-F77,confirmed,2026-12-28
+f77,parking_mode,yes,Requires a separately purchased hardwire kit,SRC-HC-F77,confirmed,2026-12-28
+f77,cabin_camera,no,,SRC-HC-F77,confirmed,2026-12-28
+a3,touchscreen,no,,SRC-HC-A3,confirmed,2026-12-28
+a3,voice_control,no,,SRC-HC-A3,confirmed,2026-12-28
+a3,gps,unknown,Manual has no GPS menu and lists manual time setting,SRC-MAN-A3,to_be_verified,2026-12-28
+a3,phone_app,yes,Redtiger Cam app over local Wi-Fi,SRC-HC-A3,confirmed,2026-12-28
+a3,parking_mode,yes,Requires a separately purchased hardwire kit,SRC-HC-A3,confirmed,2026-12-28
+a3,cabin_camera,yes,,SRC-HC-A3,confirmed,2026-12-28
+a3,cabin_infrared_lights,yes,4 IR lights,SRC-MAN-A3,confirmed,2026-12-28
