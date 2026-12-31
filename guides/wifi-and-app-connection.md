@@ -12,7 +12,7 @@ Install the Redtiger Cam app, turn on the dash cam Wi-Fi, and join that network 
 
 - [Redtiger Cam for iPhone](https://apps.apple.com/app/id6723890688)
 - [Redtiger Cam for Android](https://play.google.com/store/apps/details?id=com.tanglink.regtiger)
-- [Official app page](https://redtigercam.com/pages/app)
+- [Official app page](https://redtigercam.com/pages/app?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=wifi-and-app-connection)
 
 ## Turn on dash cam Wi-Fi
 

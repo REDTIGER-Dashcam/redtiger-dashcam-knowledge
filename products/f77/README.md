@@ -26,7 +26,7 @@ The F77 is a front and rear dash cam that records 4K on both cameras. Unlike mos
 | Power port | USB-C | `SRC-HC-F77` |
 | Rear camera port | USB-C | `SRC-HC-F77` |
 | Operating temperature | -4°F to 158°F | `SRC-MAN-F77` |
-| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form) | `SRC-MAN-F77` |
+| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f77) | `SRC-MAN-F77` |
 
 ## Recording modes
 
@@ -77,11 +77,11 @@ The rear camera connects over Ethernet and must detect a signal at each startup.
 
 ## Official resources
 
-- [F77 product page](https://redtigercam.com/products/f77-starvis-2-4k-4k-dual-imx678-voice-control-5-8ghz-high-speed-wifi-dash-cam)
-- [F77 product resources](https://helpcenter.redtigercam.com/articles/articles/790479050648608768)
-- [F77 user manual](https://helpcenter.redtigercam.com/articles/articles/759947661208793088)
-- [F77 firmware](https://helpcenter.redtigercam.com/articles/articles/790717561061322752). Update only if you need to, and match your exact model and version.
-- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us)
+- [F77 product page](https://redtigercam.com/products/f77-starvis-2-4k-4k-dual-imx678-voice-control-5-8ghz-high-speed-wifi-dash-cam?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f77)
+- [F77 product resources](https://helpcenter.redtigercam.com/articles/articles/790479050648608768?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f77)
+- [F77 user manual](https://helpcenter.redtigercam.com/articles/articles/759947661208793088?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f77)
+- [F77 firmware](https://helpcenter.redtigercam.com/articles/articles/790717561061322752?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f77). Update only if you need to, and match your exact model and version.
+- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f77)
 
 ## Sources
 

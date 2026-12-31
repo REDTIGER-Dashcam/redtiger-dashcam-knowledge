@@ -19,7 +19,7 @@
 - 客户资料、订单信息、内部测试记录、成本、未发布产品和商业秘密。
 - 固件文件、说明书 PDF、未获授权的图片。只放官方链接。
 - 排名、销量、“最好”或“第一”一类宣传语。
-- 联盟推广链接和带追踪参数的链接。
+- 联盟推广链接，以及第 9 节以外的追踪参数。
 
 外部用户的更正可以通过 Issue 提出，但必须附官方来源。客服问题请转到官方客服。
 
@@ -96,7 +96,21 @@
 - [ ] 不确定的信息标记为 `To Be Verified`
 - [ ] CSV 和页面一致
 - [ ] 内部链接和官方链接可以打开
+- [ ] 官网和 Help Center 链接已按第 9 节添加 UTM
 - [ ] 没有重复已有页面的内容
 - [ ] 没有客户资料、内部资料或未授权素材
 - [ ] 英文自然，没有夸大宣传
 - [ ] 已更新 `CHANGELOG.md`
+
+## 9. 官网链接的 UTM 规则
+
+所有指向 `redtigercam.com` 和 `helpcenter.redtigercam.com` 的链接都要加上以下参数：
+
+```text
+?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=<页面标识>
+```
+
+- 前三个参数固定不变，全部使用小写。
+- `utm_content` 表示链接所在的页面：首页用 `home`，产品目录用 `product-index`，产品页用型号 ID，例如 `f17-elite`，其他页面用不带 `.md` 的文件名，例如 `parking-mode-guide`。
+- 链接原本已有 `?` 时，用 `&` 连接。链接带 `#` 锚点时，参数放在 `#` 前面。
+- 知识库内部链接、邮箱、App Store、Google Play 和文件下载链接不加 UTM。

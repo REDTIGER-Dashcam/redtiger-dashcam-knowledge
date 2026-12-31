@@ -26,7 +26,7 @@ The F9 is a compact front and rear dash cam without a screen. You set it up, cha
 | Power port | USB-C | `SRC-HC-F9` |
 | Rear camera port | 3.5 mm AV jack | `SRC-HC-F9` |
 | Operating temperature | -4°F to 158°F | `SRC-MAN-F9` |
-| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form) | `SRC-MAN-F9` |
+| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f9) | `SRC-MAN-F9` |
 
 ## Recording modes
 
@@ -73,11 +73,11 @@ The F9 supports a second camera. The F9 Lite does not, but it includes driver as
 
 ## Official resources
 
-- [F9 product page](https://redtigercam.com/products/redtiger-f9-4k-dual-front-and-rear-mini-dash-cam)
-- [F9 product resources](https://helpcenter.redtigercam.com/articles/articles/793216129163468800)
-- [F9 user manual](https://helpcenter.redtigercam.com/articles/articles/759940148593766400)
-- [F9 firmware](https://helpcenter.redtigercam.com/articles/articles/790726202402562048). Update only if you need to, and match your exact model and version.
-- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us)
+- [F9 product page](https://redtigercam.com/products/redtiger-f9-4k-dual-front-and-rear-mini-dash-cam?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f9)
+- [F9 product resources](https://helpcenter.redtigercam.com/articles/articles/793216129163468800?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f9)
+- [F9 user manual](https://helpcenter.redtigercam.com/articles/articles/759940148593766400?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f9)
+- [F9 firmware](https://helpcenter.redtigercam.com/articles/articles/790726202402562048?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f9). Update only if you need to, and match your exact model and version.
+- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f9)
 
 ## Sources
 

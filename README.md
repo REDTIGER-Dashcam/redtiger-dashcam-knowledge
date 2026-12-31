@@ -2,7 +2,7 @@
 
 Clear specifications, setup guides, and troubleshooting steps for REDTIGER dash cams sold in the United States.
 
-REDTIGER makes dash cams and accessories for everyday drivers. This knowledge base brings official product information into one place, shows where each fact came from, and marks anything that still needs checking. It supports the [REDTIGER website](https://redtigercam.com) and [Help Center](https://helpcenter.redtigercam.com/). It does not replace your user manual.
+REDTIGER makes dash cams and accessories for everyday drivers. This knowledge base brings official product information into one place, shows where each fact came from, and marks anything that still needs checking. It supports the [REDTIGER website](https://redtigercam.com?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=home) and [Help Center](https://helpcenter.redtigercam.com/?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=home). It does not replace your user manual.
 
 **Last updated:** 2026-12-28
 
@@ -39,13 +39,13 @@ Read the [data dictionary](data/README.md) before you reuse a file.
 
 ## Official links
 
-- [REDTIGER website](https://redtigercam.com)
-- [Help Center](https://helpcenter.redtigercam.com/)
-- [Contact support](https://redtigercam.com/pages/contact-us) or email support@redtigercam.com
-- [User manuals](https://helpcenter.redtigercam.com/articles/755216401998483456)
-- [Firmware](https://helpcenter.redtigercam.com/articles/755216361561198592)
-- [Redtiger Cam app](https://redtigercam.com/pages/app)
-- [Warranty policy](https://redtigercam.com/pages/warranty-policy)
+- [REDTIGER website](https://redtigercam.com?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=home)
+- [Help Center](https://helpcenter.redtigercam.com/?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=home)
+- [Contact support](https://redtigercam.com/pages/contact-us?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=home) or email support@redtigercam.com
+- [User manuals](https://helpcenter.redtigercam.com/articles/755216401998483456?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=home)
+- [Firmware](https://helpcenter.redtigercam.com/articles/755216361561198592?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=home)
+- [Redtiger Cam app](https://redtigercam.com/pages/app?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=home)
+- [Warranty policy](https://redtigercam.com/pages/warranty-policy?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=home)
 
 ## How to read the status labels
 

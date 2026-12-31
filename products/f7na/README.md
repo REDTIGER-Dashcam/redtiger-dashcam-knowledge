@@ -26,7 +26,7 @@ The F7NA is a front and rear dash cam with a 3.69-inch touchscreen, voice contro
 | Power port | USB-C | `SRC-HC-F7NA` |
 | Rear camera port | 3.5 mm AV jack | `SRC-HC-F7NA` |
 | Operating temperature | -4°F to 158°F | `SRC-MAN-F7NA` |
-| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form) | `SRC-MAN-F7NA` |
+| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7na) | `SRC-MAN-F7NA` |
 
 ## Recording modes
 
@@ -76,11 +76,11 @@ No. They are warnings only. You are always responsible for driving safely.
 
 ## Official resources
 
-- [F7NA product page](https://redtigercam.com/products/redtiger-f7na-4k-sony-starvis-2-front-and-rear-dash-cam)
-- [F7NA product resources](https://helpcenter.redtigercam.com/articles/articles/797515111977066496)
-- [F7N series user manual](https://helpcenter.redtigercam.com/articles/articles/759957016507396096)
-- [F7NA firmware](https://helpcenter.redtigercam.com/articles/articles/797513104944152576). Update only if you need to, and match your exact model and version.
-- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us)
+- [F7NA product page](https://redtigercam.com/products/redtiger-f7na-4k-sony-starvis-2-front-and-rear-dash-cam?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7na)
+- [F7NA product resources](https://helpcenter.redtigercam.com/articles/articles/797515111977066496?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7na)
+- [F7N series user manual](https://helpcenter.redtigercam.com/articles/articles/759957016507396096?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7na)
+- [F7NA firmware](https://helpcenter.redtigercam.com/articles/articles/797513104944152576?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7na). Update only if you need to, and match your exact model and version.
+- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7na)
 
 ## Sources
 

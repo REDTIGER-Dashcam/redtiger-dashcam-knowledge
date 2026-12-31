@@ -26,7 +26,7 @@ The F7NP is a front and rear dash cam with a 3.18-inch screen, a removable sucti
 | Power port | USB-C | `SRC-HC-F7NP` |
 | Rear camera port | 3.5 mm AV jack | `SRC-HC-F7NP` |
 | Operating temperature | -4°F to 158°F | `SRC-MAN-F7NP` |
-| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form) | `SRC-MAN-F7NP` |
+| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7np) | `SRC-MAN-F7NP` |
 
 ## Recording modes
 
@@ -77,11 +77,11 @@ Remove the film from the suction cup, clean the glass, choose a flat area, and l
 
 ## Official resources
 
-- [F7NP product page](https://redtigercam.com/products/redtiger-f7np-4k-dash-cam)
-- [F7NP product resources](https://helpcenter.redtigercam.com/articles/articles/790791049067442176)
-- [F7N series user manual](https://helpcenter.redtigercam.com/articles/articles/759957016507396096)
-- [F7NP firmware](https://helpcenter.redtigercam.com/articles/articles/790370453105172480). Update only if you need to, and match your exact model and version.
-- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us)
+- [F7NP product page](https://redtigercam.com/products/redtiger-f7np-4k-dash-cam?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7np)
+- [F7NP product resources](https://helpcenter.redtigercam.com/articles/articles/790791049067442176?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7np)
+- [F7N series user manual](https://helpcenter.redtigercam.com/articles/articles/759957016507396096?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7np)
+- [F7NP firmware](https://helpcenter.redtigercam.com/articles/articles/790370453105172480?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7np). Update only if you need to, and match your exact model and version.
+- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7np)
 
 ## Sources
 

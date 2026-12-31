@@ -95,7 +95,7 @@ Some vehicles do not provide a normal ACC signal. In those cars, certain parking
 
 ### Does REDTIGER install dash cams?
 
-REDTIGER does not install cameras itself. You can ask an [authorized dealer](https://redtigercam.com/pages/wholesaler). The dealer sets the installation fee, and it is not included in the product price.
+REDTIGER does not install cameras itself. You can ask an [authorized dealer](https://redtigercam.com/pages/wholesaler?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=installation-guide). The dealer sets the installation fee, and it is not included in the product price.
 
 ### Can I use only the front camera?
 
@@ -103,4 +103,4 @@ Yes. REDTIGER says its dash cams work with only the front camera connected.
 
 ### Where can I see an official video?
 
-Visit the [REDTIGER installation page](https://redtigercam.com/pages/redtiger-installtion-guide).
+Visit the [REDTIGER installation page](https://redtigercam.com/pages/redtiger-installtion-guide?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=installation-guide).

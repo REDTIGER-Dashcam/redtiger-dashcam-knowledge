@@ -83,7 +83,7 @@ Check the [wiring table](installation-guide.md#install-an-acc-hardwire-kit) and 
 4. Back up your videos and format the card.
 5. Set the clip length to 1 minute.
 
-On a computer, you can use the [REDTIGER Player](https://redtigercam.com/pages/redtiger-player).
+On a computer, you can use the [REDTIGER Player](https://redtigercam.com/pages/redtiger-player?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=troubleshooting-guide).
 
 ## Camera feels hot
 
@@ -95,9 +95,9 @@ Do not update a camera that works normally. The wrong file can permanently damag
 
 1. Find the current version in the camera menu.
 2. Contact support if you are not sure that a file matches your model and version.
-3. Get the file only from the [official firmware page](https://helpcenter.redtigercam.com/articles/755216361561198592).
+3. Get the file only from the [official firmware page](https://helpcenter.redtigercam.com/articles/755216361561198592?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=troubleshooting-guide).
 4. Back up your videos.
-5. Follow the [official update steps](https://helpcenter.redtigercam.com/articles/articles/759608742459580416), and keep the power connected until the camera restarts.
+5. Follow the [official update steps](https://helpcenter.redtigercam.com/articles/articles/759608742459580416?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=troubleshooting-guide), and keep the power connected until the camera restarts.
 
 App updates are available only for some models. The official list of supported models is **To Be Verified**, so check with support first.
 
@@ -105,4 +105,4 @@ App updates are available only for some models. The official list of supported m
 
 Have these details ready: model, firmware version, purchase channel, order number, a short description, and a photo or video of the problem. Send them privately. Do not post an order number in GitHub Issues.
 
-[Contact REDTIGER support](https://redtigercam.com/pages/contact-us) or email support@redtigercam.com. You can also review the [warranty policy](https://redtigercam.com/pages/warranty-policy).
+[Contact REDTIGER support](https://redtigercam.com/pages/contact-us?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=troubleshooting-guide) or email support@redtigercam.com. You can also review the [warranty policy](https://redtigercam.com/pages/warranty-policy?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=troubleshooting-guide).

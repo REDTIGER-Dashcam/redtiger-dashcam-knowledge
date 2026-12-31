@@ -34,7 +34,7 @@ The same information is available in [sd-card-compatibility.csv](../data/sd-card
 | Write speed | At least 10 MB/s |
 | Capacity | 64GB or more is recommended in several manuals |
 | Durability | High Endurance cards are preferred because dash cams write all the time |
-| Brand | Several manuals recommend a [REDTIGER memory card](https://redtigercam.com/collections/sd-card) |
+| Brand | Several manuals recommend a [REDTIGER memory card](https://redtigercam.com/collections/sd-card?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=sd-card-compatibility) |
 
 This page does not list approved cards from other brands because no official tested list was found. A card can meet these requirements and still have a compatibility problem.
 

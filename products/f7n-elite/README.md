@@ -26,7 +26,7 @@ The F7N Elite is a front and rear dash cam with a touchscreen, voice control, an
 | Power port | USB-C | `SRC-HC-F7N-ELITE` |
 | Rear camera port | 3.5 mm AV jack | `SRC-HC-F7N-ELITE` |
 | Operating temperature | -4°F to 158°F | `SRC-MAN-F7N-ELITE` |
-| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form) | `SRC-MAN-F7N-ELITE` |
+| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7n-elite) | `SRC-MAN-F7N-ELITE` |
 
 ## Recording modes
 
@@ -75,10 +75,10 @@ It uses a removable, rotatable 3M adhesive mount with a detachable slide cover.
 
 ## Official resources
 
-- [F7N Elite product resources](https://helpcenter.redtigercam.com/articles/articles/790798175022166016)
-- [F7N series user manual](https://helpcenter.redtigercam.com/articles/articles/759957016507396096)
-- [F7N Elite firmware](https://helpcenter.redtigercam.com/articles/articles/790704138797789184). Update only if you need to, and match your exact model and version.
-- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us)
+- [F7N Elite product resources](https://helpcenter.redtigercam.com/articles/articles/790798175022166016?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7n-elite)
+- [F7N series user manual](https://helpcenter.redtigercam.com/articles/articles/759957016507396096?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7n-elite)
+- [F7N Elite firmware](https://helpcenter.redtigercam.com/articles/articles/790704138797789184?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7n-elite). Update only if you need to, and match your exact model and version.
+- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7n-elite)
 
 ## Sources
 

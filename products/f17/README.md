@@ -26,7 +26,7 @@ The F17 is a three-channel dash cam that records the road ahead, the cabin, and 
 | Power port | USB-C | `SRC-HC-F17` |
 | Rear camera port | 3.5 mm AV jack | `SRC-HC-F17` |
 | Operating temperature | -4°F to 158°F | `SRC-MAN-F17` |
-| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form) | `SRC-MAN-F17` |
+| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17) | `SRC-MAN-F17` |
 
 ## Recording modes
 
@@ -76,11 +76,11 @@ Yes. The menu has an inside camera setting. There is also a two-camera mode with
 
 ## Official resources
 
-- [F17 product page](https://redtigercam.com/products/redtiger-f17-4k-3-channel-5g-wifi-dash-cam)
-- [F17 product resources](https://helpcenter.redtigercam.com/articles/articles/793852257243906048)
-- [F17 user manual](https://helpcenter.redtigercam.com/articles/articles/759938952874926080)
-- [F17 firmware](https://helpcenter.redtigercam.com/articles/articles/790714132965646336). Update only if you need to, and match your exact model and version.
-- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us)
+- [F17 product page](https://redtigercam.com/products/redtiger-f17-4k-3-channel-5g-wifi-dash-cam?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17)
+- [F17 product resources](https://helpcenter.redtigercam.com/articles/articles/793852257243906048?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17)
+- [F17 user manual](https://helpcenter.redtigercam.com/articles/articles/759938952874926080?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17)
+- [F17 firmware](https://helpcenter.redtigercam.com/articles/articles/790714132965646336?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17). Update only if you need to, and match your exact model and version.
+- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17)
 
 ## Sources
 

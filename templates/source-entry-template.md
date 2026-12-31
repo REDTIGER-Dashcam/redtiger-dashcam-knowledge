@@ -7,3 +7,5 @@
 ```
 
 登记前确认：链接可以公开打开、内容适用于美国市场、型号准确、版本号正确。
+
+官网和 Help Center 链接需要添加 UTM，规则见 `CONTRIBUTING.md` 第 9 节。来源表中的 `utm_content` 填 `sources`。

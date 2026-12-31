@@ -26,7 +26,7 @@ The F7N Touch (also written F7NT) is a front and rear dash cam that adds a touch
 | Power port | USB-C | `SRC-HC-F7N-TOUCH` |
 | Rear camera port | 3.5 mm AV jack | `SRC-HC-F7N-TOUCH` |
 | Operating temperature | -4°F to 158°F | `SRC-MAN-F7N-TOUCH` |
-| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form) | `SRC-MAN-F7N-TOUCH` |
+| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7n-touch) | `SRC-MAN-F7N-TOUCH` |
 
 ## Recording modes
 
@@ -70,11 +70,11 @@ REDTIGER says it is installed inside the car.
 
 ## Official resources
 
-- [F7N Touch product page](https://redtigercam.com/products/redtiger-f7nt-touch-screen-4k-dual-dash-cam)
-- [F7N Touch product resources](https://helpcenter.redtigercam.com/articles/articles/790792813000024064)
-- [F7N series user manual](https://helpcenter.redtigercam.com/articles/articles/759957016507396096)
-- [F7N Touch firmware](https://helpcenter.redtigercam.com/articles/articles/790376802831380480). Update only if you need to, and match your exact model and version.
-- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us)
+- [F7N Touch product page](https://redtigercam.com/products/redtiger-f7nt-touch-screen-4k-dual-dash-cam?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7n-touch)
+- [F7N Touch product resources](https://helpcenter.redtigercam.com/articles/articles/790792813000024064?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7n-touch)
+- [F7N series user manual](https://helpcenter.redtigercam.com/articles/articles/759957016507396096?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7n-touch)
+- [F7N Touch firmware](https://helpcenter.redtigercam.com/articles/articles/790376802831380480?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7n-touch). Update only if you need to, and match your exact model and version.
+- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f7n-touch)
 
 ## Sources
 

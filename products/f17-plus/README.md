@@ -26,7 +26,7 @@ The F17 Plus is a four-channel dash cam. It records the road ahead, the front ca
 | Power port | USB-C | `SRC-HC-F17-PLUS` |
 | Rear camera port | USB-C | `SRC-HC-F17-PLUS` |
 | Operating temperature | -4°F to 158°F | `SRC-MAN-F17-PLUS` |
-| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form) | `SRC-MAN-F17-PLUS` |
+| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17-plus) | `SRC-MAN-F17-PLUS` |
 
 ## Recording modes
 
@@ -68,11 +68,11 @@ The rear camera connects over Ethernet and must detect a signal at each startup.
 
 ## Official resources
 
-- [F17 Plus product page](https://redtigercam.com/products/redtiger-f17-plus-4-channels-2-7k-sony-starvis-2-5-8-ghz-wifi-touch-screen-dash-cam)
-- [F17 Plus product resources](https://helpcenter.redtigercam.com/articles/articles/793850633414647808)
-- [F17 Plus user manual](https://helpcenter.redtigercam.com/articles/articles/759950957470363648)
-- [F17 Plus firmware](https://helpcenter.redtigercam.com/articles/articles/790715526781939712). Update only if you need to, and match your exact model and version.
-- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us)
+- [F17 Plus product page](https://redtigercam.com/products/redtiger-f17-plus-4-channels-2-7k-sony-starvis-2-5-8-ghz-wifi-touch-screen-dash-cam?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17-plus)
+- [F17 Plus product resources](https://helpcenter.redtigercam.com/articles/articles/793850633414647808?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17-plus)
+- [F17 Plus user manual](https://helpcenter.redtigercam.com/articles/articles/759950957470363648?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17-plus)
+- [F17 Plus firmware](https://helpcenter.redtigercam.com/articles/articles/790715526781939712?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17-plus). Update only if you need to, and match your exact model and version.
+- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17-plus)
 
 ## Sources
 

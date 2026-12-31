@@ -29,7 +29,7 @@ If time-lapse and the G-sensor are both active, time-lapse clips go to the Norma
 | ACC | Fuse box | More stable, and works with more vehicles | Takes more work. A poor installation can drain the battery or affect car electronics. |
 | OBD | OBD port | Plug-in installation | Does not work with some vehicles |
 
-The help center lists both kits as accessories for the models on this page. Confirm the connector and version on the [hardwire kit page](https://redtigercam.com/products/redtiger-t27-f4-f8-f9-f17-f77-a4-a6-dash-cam-hardwire-kit-for-parking-monitor) before you order.
+The help center lists both kits as accessories for the models on this page. Confirm the connector and version on the [hardwire kit page](https://redtigercam.com/products/redtiger-t27-f4-f8-f9-f17-f77-a4-a6-dash-cam-hardwire-kit-for-parking-monitor?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=parking-mode-guide) before you order.
 
 For wiring steps, see [install a hardwire kit](installation-guide.md#install-an-acc-hardwire-kit).
 

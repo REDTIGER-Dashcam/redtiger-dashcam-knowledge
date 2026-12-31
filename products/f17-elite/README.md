@@ -26,7 +26,7 @@ The F17 Elite is a three-channel dash cam with a 4K front camera, a 1080p cabin 
 | Power port | USB-C | `SRC-HC-F17-ELITE` |
 | Rear camera port | USB-C | `SRC-HC-F17-ELITE` |
 | Operating temperature | -4°F to 158°F | `SRC-MAN-F17-ELITE` |
-| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form) | `SRC-MAN-F17-ELITE` |
+| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17-elite) | `SRC-MAN-F17-ELITE` |
 
 ## Recording modes
 
@@ -74,11 +74,11 @@ The help center says the screen saver is on by default to protect the device and
 
 ## Official resources
 
-- [F17 Elite product page](https://redtigercam.com/products/redtiger-f17elite-4k-3-channel-full-night-color-wifi6-dash-cam)
-- [F17 Elite product resources](https://helpcenter.redtigercam.com/articles/articles/790480630592593920)
-- [F17 Elite user manual](https://helpcenter.redtigercam.com/articles/articles/759951836585631744)
-- [F17 Elite firmware](https://helpcenter.redtigercam.com/articles/articles/790715581978980352). Update only if you need to, and match your exact model and version.
-- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us)
+- [F17 Elite product page](https://redtigercam.com/products/redtiger-f17elite-4k-3-channel-full-night-color-wifi6-dash-cam?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17-elite)
+- [F17 Elite product resources](https://helpcenter.redtigercam.com/articles/articles/790480630592593920?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17-elite)
+- [F17 Elite user manual](https://helpcenter.redtigercam.com/articles/articles/759951836585631744?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17-elite)
+- [F17 Elite firmware](https://helpcenter.redtigercam.com/articles/articles/790715581978980352?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17-elite). Update only if you need to, and match your exact model and version.
+- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=f17-elite)
 
 ## Sources
 

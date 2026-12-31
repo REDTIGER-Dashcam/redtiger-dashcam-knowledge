@@ -26,7 +26,7 @@ The A3 is a three-channel dash cam with a 2.5K front camera and 1080p cabin and 
 | Power port | USB-C | `SRC-HC-A3` |
 | Rear camera port | 3.5 mm AV jack | `SRC-HC-A3` |
 | Operating temperature | -4°F to 158°F | `SRC-MAN-A3` |
-| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form) | `SRC-MAN-A3` |
+| Warranty | 18 months, plus 6 months after [registration](https://redtigercam.com/pages/warranty-form?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=a3) | `SRC-MAN-A3` |
 
 ## Recording modes
 
@@ -73,11 +73,11 @@ They light the cabin in the dark with light that people cannot see. They help th
 
 ## Official resources
 
-- [A3 product page](https://redtigercam.com/products/redtiger-a3-3-channel-dash-cam-front-and-rear-inside-2-5k-1080p-1080p-dash-camera-for-cars-with-wifi-ir-night-view-3-18-screen-parking-mode-loop-recording)
-- [A3 product resources](https://helpcenter.redtigercam.com/articles/articles/791425212213911552)
-- [A3 user manual](https://helpcenter.redtigercam.com/articles/articles/759946831256694784)
-- [A3 firmware](https://helpcenter.redtigercam.com/articles/articles/790718215964143616). Update only if you need to, and match your exact model and version.
-- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us)
+- [A3 product page](https://redtigercam.com/products/redtiger-a3-3-channel-dash-cam-front-and-rear-inside-2-5k-1080p-1080p-dash-camera-for-cars-with-wifi-ir-night-view-3-18-screen-parking-mode-loop-recording?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=a3)
+- [A3 product resources](https://helpcenter.redtigercam.com/articles/articles/791425212213911552?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=a3)
+- [A3 user manual](https://helpcenter.redtigercam.com/articles/articles/759946831256694784?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=a3)
+- [A3 firmware](https://helpcenter.redtigercam.com/articles/articles/790718215964143616?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=a3). Update only if you need to, and match your exact model and version.
+- [Contact REDTIGER support](https://redtigercam.com/pages/contact-us?utm_source=github&utm_medium=referral&utm_campaign=knowledge_base&utm_content=a3)
 
 ## Sources
 
